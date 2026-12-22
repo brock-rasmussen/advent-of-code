@@ -1,0 +1,9 @@
+{
+  "name": "advent-of-code-solutions",
+  "private": true,
+  "workspaces": ["20*"],
+  "scripts": { "test:lint": "standard" },
+  "eslintConfig": { "extends": ["standard"], "root": true },
+  "dependencies": { "advent-of-code": "^5.0.0", "crypto-js": "^4.0.0", "dotenv": "^8.2.0" },
+  "devDependencies": { "standard": "^16.0.3" }
+}

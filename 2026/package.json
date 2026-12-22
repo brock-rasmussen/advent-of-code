@@ -1,0 +1,9 @@
+{
+  "name": "advent-of-code-2026",
+  "private": true,
+  "adventConfig": {
+    "year": "2026",
+    "nameTemplate": "src/day{{num}}.js",
+    "templateFile": "../config/template.js"
+  }
+}
